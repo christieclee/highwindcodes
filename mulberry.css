@@ -577,6 +577,21 @@ background-size: cover;
      background-position: 10px -80px;
  }
 
+  #ws {
+ --hmain: 153, 121, 100;
+--haccent: 204, 176, 124; 
+--mbg-image: url(https://i.postimg.cc/JtVsH13C/28.png);
+}
+
+  #ws .mulberry-image:after  { 
+    background-size: cover;
+     background-position: 10px -80px;
+ }
+
+ #ws .m-lastname {
+   left: 10px;
+ }
+
   #wm {
   --hmain:106, 150, 168;
 --haccent: 204, 176, 124; 
